@@ -1,0 +1,95 @@
+================================================================================
+                    STACK + HEAP PRACTICE MASTER LIST
+                      Amazon SDE-1 Interview Ready
+================================================================================
+
+DAY 2 — LEETCODE PRACTICE LIST
+Aligned with Amazon SDE-1, split into MUST DO vs OPTIONAL
+
+================================================================================
+STACK — MUST DO (VERY HIGH PRIORITY)
+================================================================================
+Non-negotiable for Amazon:
+
+1. 20 – Valid Parentheses
+2. 496 – Next Greater Element I
+3. 503 – Next Greater Element II
+4. 739 – Daily Temperatures
+5. 84 – Largest Rectangle in Histogram
+6. 85 – Maximal Rectangle (bonus if time)
+
+If you can solve 84 confidently → stack is DONE.
+
+================================================================================
+STACK — OPTIONAL (If time permits)
+================================================================================
+
+7. 155 – Min Stack
+8. 150 – Evaluate Reverse Polish Notation
+9. 71 – Simplify Path
+
+================================================================================
+PRIORITY QUEUE / HEAP — MUST DO
+================================================================================
+These show up a lot in Amazon interviews:
+
+10. 215 – Kth Largest Element in an Array
+11. 347 – Top K Frequent Elements
+12. 703 – Kth Largest Element in a Stream
+13. 23 – Merge K Sorted Lists
+14. 973 – K Closest Points to Origin
+
+================================================================================
+HEAP + GREEDY / SCHEDULING — MUST DO
+================================================================================
+
+15. 253 – Meeting Rooms II
+16. 621 – Task Scheduler
+17. 1046 – Last Stone Weight
+
+================================================================================
+OPTIONAL / BONUS (Only if confident)
+================================================================================
+
+18. 295 – Find Median from Data Stream
+19. 871 – Minimum Number of Refueling Stops
+
+================================================================================
+HOW TO PRACTICE (IMPORTANT)
+================================================================================
+
+If time is VERY TIGHT, do only these 8:
+• 739 – Daily Temperatures
+• 84 – Largest Rectangle in Histogram
+• 215 – Kth Largest Element in an Array
+• 347 – Top K Frequent Elements
+• 23 – Merge K Sorted Lists
+• 253 – Meeting Rooms II
+• 621 – Task Scheduler
+• 20 – Valid Parentheses
+
+That alone is Amazon-safe.
+
+================================================================================
+WHAT AMAZON EXPECTS FROM THESE
+================================================================================
+
+They don't expect tricks — they expect you to:
+• Choose the right data structure
+• Explain why stack / why heap
+• Write clean logic
+• Handle edge cases
+
+================================================================================
+DAY 2 STATUS
+================================================================================
+
+Concepts ✅
+Intuition ✅
+Patterns ✅
+LeetCode list ✅
+
+Next step: When ready, reply "START DAY 3"
+Day 3 = Trees + DFS patterns + quick DP (very important)
+
+================================================================================

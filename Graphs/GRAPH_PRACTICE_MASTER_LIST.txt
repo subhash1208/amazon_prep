@@ -1,0 +1,108 @@
+================================================================================
+                        GRAPH PRACTICE MASTER LIST
+                      Amazon SDE-1 Interview Ready
+================================================================================
+
+This list is curated from:
+• Amazon SDE-1 recent discussions
+• NeetCode graph section  
+• LeetCode 75 / Top Interview 150
+• Fire/Forest/Dependency patterns Amazon loves
+
+================================================================================
+LEVEL 1 — FOUNDATION (Must Solve)
+================================================================================
+Lock BFS/DFS basics:
+
+1. 200 – Number of Islands
+2. 695 – Max Area of Island  
+3. 733 – Flood Fill
+4. 463 – Island Perimeter
+5. 547 – Number of Provinces
+
+Goal: Traversal + visited discipline
+
+================================================================================
+LEVEL 2 — CONNECTED COMPONENTS & CYCLE
+================================================================================
+Test graph correctness:
+
+6. 261 – Graph Valid Tree
+7. 684 – Redundant Connection
+8. 1971 – Find if Path Exists in Graph
+9. 785 – Is Graph Bipartite
+
+Goal: Cycle + Union Find intuition
+
+================================================================================
+LEVEL 3 — TOPOLOGICAL SORT (Amazon Favorite)
+================================================================================
+
+10. 207 – Course Schedule
+11. 210 – Course Schedule II
+12. 802 – Find Eventual Safe States
+
+Goal: Indegree + DAG thinking
+
+================================================================================
+LEVEL 4 — SHORTEST PATH
+================================================================================
+
+13. 1091 – Shortest Path in Binary Matrix (BFS)
+14. 542 – 01 Matrix (Multi-source BFS)
+15. 994 – Rotting Oranges
+16. 743 – Network Delay Time (Dijkstra)
+
+Goal: BFS vs Dijkstra clarity
+
+================================================================================
+LEVEL 5 — GRID / FIRE / FOREST (HIGH ROI)
+================================================================================
+
+17. 286 – Walls and Gates
+18. 417 – Pacific Atlantic Water Flow
+19. 934 – Shortest Bridge
+20. 1162 – As Far from Land as Possible
+
+Goal: Multi-source BFS & grid mastery
+
+================================================================================
+LEVEL 6 — UNION FIND (Selective but Important)
+================================================================================
+
+21. 323 – Number of Connected Components in an Undirected Graph
+22. 721 – Accounts Merge
+23. 990 – Satisfiability of Equality Equations
+
+Goal: Parent/find/union logic
+
+================================================================================
+WHAT TO ACTUALLY DO (Time-boxed)
+================================================================================
+
+You do NOT need all for Amazon SDE-1.
+
+ABSOLUTE MUST (If time is tight):
+• 200 – Number of Islands
+• 207 – Course Schedule  
+• 994 – Rotting Oranges
+• 743 – Network Delay Time
+• 684 – Redundant Connection
+• 785 – Is Graph Bipartite
+
+If you can solve these without hints, you are graph-safe.
+
+================================================================================
+MILESTONE ACHIEVED
+================================================================================
+
+You are now graph-ready for Amazon.
+
+NEXT: DAY 2 — STACK + PRIORITY QUEUE
+This is where Amazon:
+• Checks problem-solving maturity
+• Loves monotonic stack & top-K logic
+
+Reply "START DAY 2" to begin Stack (Monotonic Stack) immediately.
+
+================================================================================

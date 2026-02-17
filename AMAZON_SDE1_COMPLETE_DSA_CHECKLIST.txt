@@ -1,0 +1,260 @@
+================================================================================
+                    AMAZON SDE-1 COMPLETE DSA PROBLEM LIST
+                         FINAL COVERAGE CHECKLIST
+================================================================================
+
+This is the COMPLETE, NOTHING-MISSED, AMAZON-SDE-1-SAFE MASTER DSA PROBLEM LIST.
+Includes core + optional + insurance coverage for all topics.
+
+You do NOT need to solve all before interview.
+This list is for coverage confidence and revision.
+
+================================================================================
+1. ARRAYS (FOUNDATION – VERY IMPORTANT)
+================================================================================
+
+MUST-DO:
+1. 1 – Two Sum
+2. 121 – Best Time to Buy and Sell Stock
+3. 53 – Maximum Subarray (Kadane)
+4. 238 – Product of Array Except Self
+5. 560 – Subarray Sum Equals K
+
+OPTIONAL / BONUS:
+6. 217 – Contains Duplicate
+7. 189 – Rotate Array
+8. 152 – Maximum Product Subarray
+9. 169 – Majority Element
+10. 88 – Merge Sorted Array
+
+================================================================================
+2. STRINGS (LIGHT BUT REQUIRED)
+================================================================================
+
+MUST-DO:
+11. 242 – Valid Anagram
+12. 3 – Longest Substring Without Repeating Characters
+13. 125 – Valid Palindrome
+14. 567 – Permutation in String
+
+OPTIONAL:
+15. 76 – Minimum Window Substring
+16. 49 – Group Anagrams
+17. 14 – Longest Common Prefix
+18. 28 – Find the Index of the First Occurrence in a String
+
+================================================================================
+3. LINKED LISTS
+================================================================================
+
+MUST-DO:
+19. 206 – Reverse Linked List
+20. 141 – Linked List Cycle
+21. 21 – Merge Two Sorted Lists
+
+OPTIONAL:
+22. 19 – Remove Nth Node From End
+23. 142 – Linked List Cycle II
+24. 234 – Palindrome Linked List
+
+================================================================================
+4. STACK (VERY HIGH ROI)
+================================================================================
+
+MUST-DO:
+25. 20 – Valid Parentheses
+26. 496 – Next Greater Element I
+27. 503 – Next Greater Element II
+28. 739 – Daily Temperatures
+29. 84 – Largest Rectangle in Histogram
+
+OPTIONAL / BONUS:
+30. 155 – Min Stack
+31. 150 – Evaluate Reverse Polish Notation
+32. 71 – Simplify Path
+33. 85 – Maximal Rectangle
+
+================================================================================
+5. QUEUE / DEQUE
+================================================================================
+
+CORE:
+34. 933 – Number of Recent Calls
+35. 239 – Sliding Window Maximum
+
+================================================================================
+6. PRIORITY QUEUE / HEAP (VERY IMPORTANT)
+================================================================================
+
+MUST-DO:
+36. 215 – Kth Largest Element in an Array
+37. 347 – Top K Frequent Elements
+38. 703 – Kth Largest Element in a Stream
+39. 23 – Merge K Sorted Lists
+40. 253 – Meeting Rooms II
+41. 621 – Task Scheduler
+
+OPTIONAL:
+42. 973 – K Closest Points to Origin
+43. 1046 – Last Stone Weight
+44. 295 – Find Median from Data Stream
+
+================================================================================
+7. TREES (AMAZON FAVORITE)
+================================================================================
+
+MUST-DO:
+45. 104 – Maximum Depth of Binary Tree
+46. 110 – Balanced Binary Tree
+47. 112 – Path Sum
+48. 543 – Diameter of Binary Tree
+49. 102 – Binary Tree Level Order Traversal
+50. 98 – Validate Binary Search Tree
+
+OPTIONAL:
+51. 236 – Lowest Common Ancestor of a Binary Tree
+52. 230 – Kth Smallest Element in a BST
+53. 199 – Binary Tree Right Side View
+
+================================================================================
+8. GRAPHS (FULL MILESTONE – VERY IMPORTANT)
+================================================================================
+
+MUST-DO:
+54. 200 – Number of Islands
+55. 695 – Max Area of Island
+56. 547 – Number of Provinces
+57. 684 – Redundant Connection
+58. 785 – Is Graph Bipartite
+59. 207 – Course Schedule
+60. 210 – Course Schedule II
+61. 994 – Rotting Oranges
+62. 1091 – Shortest Path in Binary Matrix
+63. 743 – Network Delay Time
+
+OPTIONAL:
+64. 286 – Walls and Gates
+65. 417 – Pacific Atlantic Water Flow
+66. 934 – Shortest Bridge
+67. 1162 – As Far from Land as Possible
+68. 323 – Number of Connected Components in Undirected Graph
+
+================================================================================
+9. UNION FIND (SELECTIVE)
+================================================================================
+
+CORE:
+69. 684 – Redundant Connection
+70. 323 – Number of Connected Components
+71. 721 – Accounts Merge
+
+================================================================================
+10. DYNAMIC PROGRAMMING (LIMITED FOR SDE-1)
+================================================================================
+
+SAFE MINIMUM (MUST-DO):
+72. 70 – Climbing Stairs
+73. 198 – House Robber
+
+OPTIONAL (Only if time):
+74. 322 – Coin Change
+75. 300 – Longest Increasing Subsequence
+
+================================================================================
+11. DESIGN-DSA / DATA-STRUCTURE DESIGN (IMPORTANT)
+================================================================================
+
+MUST-DO (VERY IMPORTANT):
+76. 146 – LRU Cache
+
+OPTIONAL:
+77. 155 – Min Stack
+78. 232 – Implement Queue using Stacks
+79. 225 – Implement Stack using Queues
+
+================================================================================
+FINAL CONFIDENCE STATEMENT
+================================================================================
+
+✔️ Arrays — covered
+✔️ Strings — covered
+✔️ Stack — deeply covered
+✔️ Heap — deeply covered
+✔️ Trees — deeply covered
+✔️ Graphs — deeply covered
+✔️ DP — sufficient for SDE-1
+✔️ Design-DSA — LRU included (critical)
+✔️ Nothing critical missing
+
+================================================================================
+AMAZON-OPTIMIZED REVISION ORDER
+================================================================================
+
+Based on Amazon's most frequently asked patterns + your current gaps:
+
+🔥 PHASE 1: CRITICAL GAPS (MUST COMPLETE FIRST)
+
+PRIORITY 1: DESIGN-DSA (Amazon's #1 Differentiator)
+1. 146 – LRU Cache ⭐⭐⭐ (CRITICAL - Amazon's favorite design problem)
+
+PRIORITY 2: ARRAYS - CORE PATTERNS (Foundation)
+2. 1 – Two Sum (HashMap pattern)
+3. 121 – Best Time to Buy and Sell Stock (Single pass optimization)
+4. 53 – Maximum Subarray (Kadane's algorithm)
+5. 238 – Product of Array Except Self (Prefix/suffix pattern)
+
+PRIORITY 3: STRINGS - SLIDING WINDOW (Amazon loves this)
+6. 3 – Longest Substring Without Repeating Characters ⭐⭐
+7. 567 – Permutation in String (Sliding window + frequency)
+
+🔥 PHASE 2: HIGH-FREQUENCY PATTERNS (Amazon Staples)
+
+PRIORITY 4: LINKED LISTS (Quick wins)
+8. 206 – Reverse Linked List (Fundamental)
+9. 141 – Linked List Cycle (Two pointers)
+10. 21 – Merge Two Sorted Lists (Merge pattern)
+
+PRIORITY 5: REMAINING ARRAYS (Complete the foundation)
+11. 560 – Subarray Sum Equals K (Prefix sum + HashMap)
+
+PRIORITY 6: REMAINING STRINGS (Complete core patterns)
+12. 242 – Valid Anagram (Frequency counting)
+13. 125 – Valid Palindrome (Two pointers)
+
+🔥 PHASE 3: SAFETY NET (Insurance Coverage)
+
+PRIORITY 7: BASIC DP (Amazon occasionally asks)
+14. 70 – Climbing Stairs (Basic recurrence)
+15. 198 – House Robber (State transition)
+
+PRIORITY 8: QUEUE/DEQUE (Sliding window advanced)
+16. 239 – Sliding Window Maximum (Deque pattern)
+
+================================================================================
+WHY THIS ORDER?
+================================================================================
+
+1. LRU CACHE FIRST: Amazon's #1 design problem - shows system thinking
+2. ARRAYS NEXT: Foundation for everything else
+3. STRINGS: Sliding window is Amazon's favorite pattern
+4. LINKED LISTS: Quick confidence builders
+5. DP LAST: Amazon rarely asks heavy DP for SDE-1
+
+================================================================================
+CURRENT STATUS SUMMARY
+================================================================================
+
+COMPLETED DOMAINS:
+✅ Graphs (18+ problems) - AMAZON READY
+✅ Stacks & Heaps (8 problems) - AMAZON READY
+✅ Trees (9 problems) - AMAZON READY
+
+REMAINING (Amazon-Optimized Order):
+🔄 Phase 1: Critical Gaps (7 problems) - START HERE
+⏳ Phase 2: High-frequency (6 problems)
+⏳ Phase 3: Safety Net (3 problems)
+
+TOTAL REMAINING: 16 must-do problems for complete Amazon readiness
+ESTIMATED TIME: 6-9 hours total
+
+================================================================================
